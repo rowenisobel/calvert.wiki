@@ -1,5 +1,4 @@
-**19 Aug 22: Reduce Scan**
-ImageJ and Nova; -> 2x run FITS with header; -> FITS data (+ differences); add FITS data to initial metadata CSV (using astropy table)
+**19 Aug 22: Reduce Scan**ImageJ and Nova; -> 2x run FITS with header; -> FITS data (+ differences); add FITS data to initial metadata CSV (using astropy table)
 DB, IE, SP
 
 
